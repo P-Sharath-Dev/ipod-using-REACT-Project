@@ -2,6 +2,12 @@
 
 An interactive iPod simulator built using React class components, inspired by the classic Apple iPod. The application recreates the iPod interface, rotating click wheel, menu navigation and music playback functionality.
 
+## Live Demo
+
+https://ipod-using-react-project-zeta.vercel.app/
+
+The application is deployed and hosted on Vercel.
+
 ## Features
 
 - Classic iPod-inspired user interface.
@@ -88,7 +94,15 @@ Music playback controls are available inside Music → All Songs.
 
 1. Clone the repository.
 
+```bash
+git clone https://github.com/P-Sharath-Dev/ipod-using-REACT-Project.git
+```
+
 2. Navigate to the project directory.
+
+```bash
+cd ipod-using-REACT-Project
+```
 
 3. Install the dependencies.
 
@@ -102,7 +116,7 @@ npm install
 npm start
 ```
 
-5. Open http://localhost:3000 in your browser.
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Project Objective
 
