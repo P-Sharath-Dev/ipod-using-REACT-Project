@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import Ipod from './components/Ipod.js';
 
 function App() {
