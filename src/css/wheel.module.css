@@ -1,0 +1,65 @@
+.wheel{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    /* background-color: rgb(255 252 252); */
+    background-color: rgb(255 245 154);
+    box-shadow: inset 0px 0px 20px 8px rgb(15 16 16 / 56%);
+    color: gray;
+    text-align: center;
+    position: relative;
+    user-select: none;
+    -webkit-user-drag: none;
+    cursor: pointer;
+    
+}
+
+.centerButton{
+    height: 80px;
+    width: 80px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* background-color: rgb(255 255 255); */
+    background-color: rgb(253 244 160 / 49%);
+    border: 1px solid rgb(73 70 71 / 29%);
+    border-radius: 50%;
+    box-shadow: inset 0px 0px 5px 4px rgb(202 195 195 / 40%);
+    
+}
+
+.wheel button{
+    border: none;
+    background: none;
+    position: absolute;
+    cursor: pointer;
+    
+}
+
+button i {
+    font-weight:bolder;
+    font-size:x-large;
+    color: rgb(0, 0, 0);
+    
+}
+
+.menuButton{
+    top: 9%;
+    left: 32%;
+}
+
+.prevButton{
+    left: 7%;
+    top: 45%;
+}
+
+.nextButton{
+    top: 45%;
+    right: 7%;
+}
+
+.playPauseButton{
+    bottom: 8%;
+    left: 39%;
+}

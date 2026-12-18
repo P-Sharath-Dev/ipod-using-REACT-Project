@@ -1,0 +1,23 @@
+.menu{
+    width: 50%;
+    height: 100%;
+    background-color: rgba(243, 204, 48, 0.316);
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+li{
+    padding: 10px;
+}
+
+.selected{
+    background-color: rgba(197, 151, 42, 0.849);
+    color: rgb(102, 79, 3);
+    font-weight: bold;
+}
+
+.heading{
+    padding-left: 10px;
+}

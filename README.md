@@ -1,70 +1,111 @@
-# Getting Started with Create React App
+# iPod Using React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An interactive iPod simulator built using React class components, inspired by the classic Apple iPod. The application recreates the iPod interface, rotating click wheel, menu navigation and music playback functionality.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Classic iPod-inspired user interface.
+- Interactive rotating wheel using Pointer Events.
+- Clockwise and anti-clockwise menu navigation.
+- Circular navigation between menu options.
+- Center button for selecting menu options.
+- Menu button for navigating back to previous screens.
+- Dynamic menu highlighting and preview images.
+- Music player with audio playback.
+- Play, pause, next and previous song functionality.
+- Automatic playback of the next song when the current song ends.
+- Dynamic song progress bar with elapsed time and total duration.
+- Circular navigation between songs.
 
-### `npm start`
+## Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React.js (Class Components)
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- CSS Modules
+- Font Awesome
+- Pointer Events API
+- HTML5 Audio API
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Component Architecture
 
-### `npm test`
+```text
+App
+ └── Ipod
+      ├── Display
+      │    ├── Menu
+      │    └── Screen
+      │         └── MusicPlayer
+      └── Wheel
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Component | Responsibility |
+|---|---|
+| Ipod | Manages shared state, menu navigation and music controls. |
+| Display | Manages the display layout and conditional rendering of components. |
+| Menu | Displays menu options and highlights the selected option. |
+| Screen | Displays preview images, full-screen content and the music player. |
+| MusicPlayer | Handles audio playback, song information, duration and progress. |
+| Wheel | Handles wheel rotation, pointer events and button interactions. |
 
-### `npm run build`
+## How to Use
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Rotate the wheel:** Click and drag around the empty area of the wheel to navigate through menu options.
+- **Center button:** Select the highlighted menu option.
+- **Menu button:** Return to the previous menu.
+- **Next button:** Play the next song.
+- **Previous button:** Play the previous song.
+- **Play/Pause button:** Pause or resume the current song.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Music playback controls are available inside Music → All Songs.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Concepts Implemented
 
-### `npm run eject`
+- React class components
+- State and props
+- Functional setState
+- Conditional rendering
+- Component composition
+- Parent-child communication
+- Lifting state up
+- React refs
+- Event handling
+- JavaScript array methods
+- Pointer capture
+- Angle calculation using Math.atan2()
+- Audio event handling
+- CSS Modules
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Getting Started
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Prerequisites
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Node.js
+- npm
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Installation
 
-## Learn More
+1. Clone the repository.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+2. Navigate to the project directory.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. Install the dependencies.
 
-### Code Splitting
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+4. Start the development server.
 
-### Analyzing the Bundle Size
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+5. Open http://localhost:3000 in your browser.
 
-### Making a Progressive Web App
+## Project Objective
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+This project was developed as part of the Coding Ninjas React course to strengthen my understanding of React class components, component communication, state management, event handling and JavaScript.
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The project was rebuilt independently to gain a deeper understanding of the implementation rather than relying on existing solutions.

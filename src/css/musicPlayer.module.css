@@ -1,0 +1,82 @@
+.container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* text-align: center; */
+    background: rgb(255 245 154 / 27%);
+}
+
+.songData{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.songImage{
+    width: 40%;
+    height: 70%;
+}
+
+.songImage img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.songBar{
+    height: 30%;
+    width: 100%;
+    text-align: center;
+    /* padding: 10px; */
+}
+
+.currentSongData{
+    box-sizing: border-box;
+    padding-left: 10px;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    /* text-align: start; */
+    
+}
+
+.currentSongData p{
+    font-weight: bold;
+}
+.currentSongData p,.currentSongData h2,.currentSongData h5 {
+    margin: 0;
+}
+
+.songTime {
+    width: 85%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.songBar progress {
+    width: 85%;
+    height: 10px;
+    border: 2px solid rgb(255, 204, 0);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.songBar progress::-webkit-progress-bar {
+    background-color: rgba(255, 218, 34, 0.425);
+}
+
+.songBar progress::-webkit-progress-value {
+    background-image: linear-gradient(to right, rgba(111, 255, 28, 0.649), rgb(251, 190, 6));
+    border-radius: 7px;
+}

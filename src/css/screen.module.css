@@ -1,0 +1,17 @@
+.screen{
+    width: 50%;
+    height: 100%;
+    background-color: aquamarine;
+   
+}
+
+.menuImages{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.fullScreenImage {
+    height: 100%;
+    width: 100%;
+}
