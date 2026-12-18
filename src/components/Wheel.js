@@ -1,5 +1,5 @@
 import React from "react";
-import styles from "../css/wheel.module.css";
+import wheelStyles from "../css/wheel.module.css";
 
 export default class Wheel extends React.Component{
     constructor(){
@@ -153,16 +153,16 @@ export default class Wheel extends React.Component{
     render(){
         return(
             
-            <div className={styles.wheel} onPointerDown = {this.handlePointerDown} onPointerMove = {this.onPointerMove} onPointerUp = {this.handlePointerUp}>
+            <div className={wheelStyles.wheel} onPointerDown = {this.handlePointerDown} onPointerMove = {this.onPointerMove} onPointerUp = {this.handlePointerUp}>
 
                  {/* Wheel buttons */}
-                <button className = {styles.menuButton} onClick = {this.onMenuButtonClick} ><i>Menu</i></button>
-                <button className = {styles.prevButton} onClick = {this.onPreviousButtonClick}><i className="fa-solid fa-backward-fast"></i></button>
-                <button className = {styles.nextButton} onClick = {this.onNextButtonClick}><i className="fa-solid fa-forward-fast"></i></button>
-                <button className = {styles.playPauseButton} onClick = {this.onPlayPauseButtonClick} ><i className="fa-solid fa-play"></i><i className="fa-solid fa-pause"></i></button>
+                <button className = {wheelStyles.menuButton} onClick = {this.onMenuButtonClick} ><i>Menu</i></button>
+                <button className = {wheelStyles.prevButton} onClick = {this.onPreviousButtonClick}><i className="fa-solid fa-backward-fast"></i></button>
+                <button className = {wheelStyles.nextButton} onClick = {this.onNextButtonClick}><i className="fa-solid fa-forward-fast"></i></button>
+                <button className = {wheelStyles.playPauseButton} onClick = {this.onPlayPauseButtonClick} ><i className="fa-solid fa-play"></i><i className="fa-solid fa-pause"></i></button>
 
                 {/* Center button for selecting a menu option */}
-                <div className = {styles.centerButton} onClick = {this.onCenterButtonClick}></div>
+                <div className = {wheelStyles.centerButton} onClick = {this.onCenterButtonClick}></div>
             </div>
             
         )
